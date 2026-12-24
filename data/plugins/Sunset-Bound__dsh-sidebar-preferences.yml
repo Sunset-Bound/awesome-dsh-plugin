@@ -1,0 +1,6 @@
+url: https://github.com/Sunset-Bound/dsh-sidebar-preferences
+name: Sunset-Bound/dsh-sidebar-preferences
+category: ui
+description:
+  en: Hide selected sidebar panels and Codex UI plugin shortcuts without disabling the underlying plugins.
+  zh: 自定义隐藏左侧面板和 Codex UI 的插件快捷入口，保留插件功能。
